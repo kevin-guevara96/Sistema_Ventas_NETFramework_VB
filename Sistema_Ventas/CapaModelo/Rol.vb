@@ -1,0 +1,5 @@
+﻿Public Class Rol
+    Public Property IdRol As Integer
+    Public Property Descripcion As String
+    Public Property FechaRegistro As DateTime?
+End Class

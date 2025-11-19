@@ -1,0 +1,17 @@
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaNegocio\bin\Debug\CapaNegocio.dll
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaNegocio\bin\Debug\CapaNegocio.pdb
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaNegocio\bin\Debug\CapaNegocio.xml
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaNegocio\bin\Debug\CapaDatos.dll
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaNegocio\bin\Debug\CapaModelo.dll
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaNegocio\bin\Debug\CapaDatos.pdb
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaNegocio\bin\Debug\CapaDatos.xml
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaNegocio\bin\Debug\CapaModelo.pdb
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaNegocio\bin\Debug\CapaModelo.xml
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaNegocio\obj\Debug\CapaNegocio.vbproj.AssemblyReference.cache
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaNegocio\obj\Debug\CapaNegocio.Resources.resources
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaNegocio\obj\Debug\CapaNegocio.vbproj.GenerateResource.cache
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaNegocio\obj\Debug\CapaNegocio.vbproj.CoreCompileInputs.cache
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaNegocio\obj\Debug\CapaNegocio.vbproj.CopyComplete
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaNegocio\obj\Debug\CapaNegocio.dll
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaNegocio\obj\Debug\CapaNegocio.xml
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaNegocio\obj\Debug\CapaNegocio.pdb

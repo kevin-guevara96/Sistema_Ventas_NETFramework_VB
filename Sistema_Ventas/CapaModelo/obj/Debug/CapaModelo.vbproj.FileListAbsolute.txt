@@ -1,0 +1,9 @@
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaModelo\bin\Debug\CapaModelo.dll
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaModelo\bin\Debug\CapaModelo.pdb
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaModelo\bin\Debug\CapaModelo.xml
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaModelo\obj\Debug\CapaModelo.Resources.resources
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaModelo\obj\Debug\CapaModelo.vbproj.GenerateResource.cache
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaModelo\obj\Debug\CapaModelo.vbproj.CoreCompileInputs.cache
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaModelo\obj\Debug\CapaModelo.dll
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaModelo\obj\Debug\CapaModelo.xml
+D:\curso\winforms\Sistema_Ventas\Sistema_Ventas\CapaModelo\obj\Debug\CapaModelo.pdb
